@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Demo</string>
+    <string name="welcome">Welcome to Bitcode</string>
+    <string name="batch">Android Batch</string>
+    <string name="username">Enter Name</string>
+    <string name="city">Enter City</string>
+    <string name="submit">Submit</string>
+
+    <string-array name="student_names">
+        <item>Ashish</item>
+        <item>Atharva</item>
+        <item>Suved</item>
+        <item>Ashwini</item>
+    </string-array>
+
+</resources>
+
